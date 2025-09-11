@@ -333,7 +333,7 @@ export const storesDummyData = [
         status: "approved",
         isActive: true,
         logo: gs_logo,
-        email: "greatstack@example.com",
+        email: "ommishra786022@gmail.com",
         contact: "+0 1234567890",
         createdAt: "2025-08-22T08:22:16.189Z",
         updatedAt: "2025-08-22T08:22:44.273Z",
