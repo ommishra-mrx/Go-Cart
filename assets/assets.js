@@ -316,8 +316,8 @@ export const orderDummyData = [
 
 export const dummyUserData = {
     id: "user_31dQbH27HVtovbs13X2cmqefddM",
-    name: "GreatStack",
-    email: "greatstack@example.com",
+    name: "Om Mishra",
+    email: "ommishra786022@gmail.com",
     image: gs_logo,
     cart: {}
 }
@@ -326,14 +326,14 @@ export const storesDummyData = [
     {
         id: "cmemkb98v0001tat8r1hiyxhn",
         userId: "user_31dOriXqC4TATvc0brIhlYbwwc5",
-        name: "GreatStack",
-        description: "GreatStack is the education marketplace where you can buy goodies related to coding and tech",
-        username: "greatstack",
+        name: "Om Mishra Store",
+        description: "MRX is the marketplace where you can buy goodies related to tech",
+        username: "Om Mishra",
         address: "123 Maplewood Drive Springfield, IL 62704 USA",
         status: "approved",
         isActive: true,
         logo: gs_logo,
-        email: "greatstack@example.com",
+        email: "ommishra786022@gmail.com",
         contact: "+0 1234567890",
         createdAt: "2025-08-22T08:22:16.189Z",
         updatedAt: "2025-08-22T08:22:44.273Z",
