@@ -326,9 +326,9 @@ export const storesDummyData = [
     {
         id: "cmemkb98v0001tat8r1hiyxhn",
         userId: "user_31dOriXqC4TATvc0brIhlYbwwc5",
-        name: "Om Mishra Store",
-        description: "MRX is the marketplace where you can buy goodies related to tech",
-        username: "Om Mishra",
+        name: "GreatStack",
+        description: "GreatStack is the education marketplace where you can buy goodies related to coding and tech",
+        username: "greatstack",
         address: "123 Maplewood Drive Springfield, IL 62704 USA",
         status: "approved",
         isActive: true,
